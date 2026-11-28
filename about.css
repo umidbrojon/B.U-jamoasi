@@ -3,3 +3,66 @@
 * {
   font-family: "Space Grotesk";
 }
+.menu,
+.close {
+  display: none;
+}
+.logomd {
+  display: none;
+}
+@media screen and (max-width: 992px) {
+  .navbar {
+    position: absolute;
+    background: #fff;
+    border-right: 1px solid #e1e1e1;
+    max-width: 400px;
+    top: 0px;
+    width: 100%;
+    height: 100vh;
+    padding: 40px;
+    flex-direction: column;
+    z-index: 2;
+    justify-content: start;
+    align-items: start;
+    margin: 0;
+    transform: translateX(-500px);
+  }
+  nav ul {
+    flex-direction: column;
+    margin-top: 50px;
+  }
+  .icons {
+    position: absolute;
+    bottom: 20px;
+  }
+  .info {
+    display: none;
+  }
+  .menu,
+  .close {
+    display: block;
+  }
+  .close {
+    position: absolute;
+    top: 15px;
+    right: 40px;
+  }
+  .menu {
+    position: absolute;
+    top: 15px;
+    right: 40px;
+  }
+  header {
+    position: relative;
+    display: flex;
+    margin: 0 15px !important;
+    align-items: center;
+    z-index: 1;
+  }
+  .logomd {
+    display: block;
+  }
+  .active {
+    transform: translateX(0px);
+  }
+}
