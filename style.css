@@ -23,14 +23,15 @@
     position: absolute;
     background: #fff;
     border-right: 1px solid #e1e1e1;
-    max-width: 400px;
+    max-width: 100%;
     top: 0px;
     width: 100%;
     height: 100vh;
     padding: 40px;
-    flex-direction: column;
+    left: 0;
+    flex-direction: column !important;
     z-index: 999999 !important;
-    justify-content: start;
+    justify-content: start !important;
     align-items: start;
     margin: 0;
     transform: translateX(-500px);
@@ -41,7 +42,7 @@
   }
   .icons {
     position: absolute;
-    bottom: 20px;
+    bottom: 40px;
   }
   .info {
     display: none;
@@ -58,12 +59,12 @@
   .menu {
     position: absolute;
     top: 15px;
-    right: 40px;
+    right: 10px;
   }
   header {
     position: relative;
     display: flex;
-    margin: 0 15px !important;
+    padding: 0 15px !important;
     align-items: center;
     z-index: 1;
   }
