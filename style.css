@@ -35,7 +35,7 @@
     justify-content: start !important;
     align-items: start;
     margin: 0;
-    transform: translateX(-500px);
+    transform: translateX(-1200px);
   }
   nav ul {
     flex-direction: column;
